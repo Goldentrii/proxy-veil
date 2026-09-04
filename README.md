@@ -7,7 +7,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D18-brightgreen)](https://nodejs.org)
 [![CI](https://github.com/Goldentrii/proxy4agent/actions/workflows/ci.yml/badge.svg)](https://github.com/Goldentrii/proxy4agent/actions)
-[![Smithery](https://smithery.ai/badge/proxy4agent)](https://smithery.ai/server/proxy4agent)
+[![LightNow capabilities](https://lightnow.ai/badge/io.github.Goldentrii/proxy-veil)](https://lightnow.ai/servers/io.github.Goldentrii/proxy-veil)
 [![English](https://img.shields.io/badge/lang-English-blue?style=flat-square)](#proxy4agent)
 [![中文文档](https://img.shields.io/badge/lang-中文文档-red?style=flat-square)](#proxy4agent中文文档)
 
